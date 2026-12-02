@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title description">
+  <title id="title">iSports — Every game has a world</title>
+  <desc id="description">A glowing blue globe connects basketball, football, and motorsport across a dark night sky.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d19"/>
+      <stop offset=".58" stop-color="#101c35"/>
+      <stop offset="1" stop-color="#07111d"/>
+    </linearGradient>
+    <radialGradient id="globe" cx=".35" cy=".28" r=".78">
+      <stop offset="0" stop-color="#55b5ff"/>
+      <stop offset=".5" stop-color="#2373e8"/>
+      <stop offset="1" stop-color="#102c70"/>
+    </radialGradient>
+    <linearGradient id="arc" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#79d8ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#79d8ff"/>
+      <stop offset="1" stop-color="#79d8ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="11" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="globeClip"><circle cx="1070" cy="265" r="165"/></clipPath>
+  </defs>
+  <rect width="1400" height="520" rx="34" fill="url(#background)"/>
+  <g fill="#c7e7ff" opacity=".8">
+    <circle cx="84" cy="76" r="2"/><circle cx="318" cy="105" r="1.5"/><circle cx="555" cy="63" r="2"/>
+    <circle cx="733" cy="116" r="1.4"/><circle cx="1285" cy="84" r="2"/><circle cx="1224" cy="452" r="1.5"/>
+    <circle cx="796" cy="433" r="2"/><circle cx="149" cy="406" r="1.4"/><circle cx="411" cy="452" r="1.7"/>
+  </g>
+  <path d="M715 265c125-150 260-182 424-94" fill="none" stroke="url(#arc)" stroke-width="2"/>
+  <path d="M718 265c146 147 275 183 423 94" fill="none" stroke="url(#arc)" stroke-width="2"/>
+  <circle cx="1070" cy="265" r="181" fill="#287cf3" opacity=".12" filter="url(#glow)"/>
+  <circle cx="1070" cy="265" r="165" fill="url(#globe)" stroke="#9cdfff" stroke-opacity=".7" stroke-width="2"/>
+  <g clip-path="url(#globeClip)" fill="none" stroke="#a9ddff" stroke-opacity=".29">
+    <ellipse cx="1070" cy="265" rx="76" ry="165"/>
+    <ellipse cx="1070" cy="265" rx="132" ry="165"/>
+    <ellipse cx="1070" cy="265" rx="165" ry="65"/>
+    <ellipse cx="1070" cy="265" rx="165" ry="118"/>
+    <path d="M905 265h330M1070 100v330"/>
+  </g>
+  <g fill="#bce9ff" opacity=".8">
+    <path d="m1010 175 32-18 21 9 8 21-14 8-7 21-19 8-9 25-18-3-7-22-21-9 4-20 18-4z"/>
+    <path d="m1096 209 23-10 26 12 6 22-13 12 4 22-19 12-15-9-17 8-12-17 13-22-6-16z"/>
+    <path d="m1035 281 24 6 12 28-11 38-18 25-14-20 5-30-13-21z"/>
+    <path d="m1149 306 34-13 24 15-12 20-30 4-24-11z"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+    <text x="84" y="185" font-size="19" font-weight="700" letter-spacing="5" fill="#8fcbff">ONE HOME FOR EVERY SPORT</text>
+    <text x="80" y="271" font-size="77" font-weight="700" letter-spacing="-3">iSports</text>
+    <text x="84" y="321" font-size="28" fill="#c7d7ed">Every game has a world.</text>
+    <text x="84" y="378" font-size="17" letter-spacing="2" fill="#8da4c4">SCORES  /  STORIES  /  STATS</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4" text-anchor="middle">
+    <g transform="translate(890 142)"><circle r="27" fill="#122849" stroke="#79caff"/><text y="5" fill="#fff">NBA</text></g>
+    <g transform="translate(1230 168)"><circle r="27" fill="#122849" stroke="#79caff"/><text y="5" fill="#fff">F1</text></g>
+    <g transform="translate(1228 365)"><circle r="27" fill="#122849" stroke="#79caff"/><text y="5" fill="#fff">FC</text></g>
+    <g transform="translate(890 388)"><circle r="27" fill="#122849" stroke="#79caff"/><text y="5" fill="#fff">LIVE</text></g>
+  </g>
+  <g fill="none" stroke="#70cbff" stroke-width="2" opacity=".75">
+    <path d="M916 153 962 179M1205 183l-32 19M1204 347l-31-20M916 375l47-31"/>
+  </g>
+</svg>
